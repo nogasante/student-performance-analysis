@@ -23,7 +23,21 @@ A scatter plot was used to show the relationship between study hours and scores.
 
 ## 🚀 How to Run
 1. Install dependencies:
-   pip install pandas matplotlib
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 2. Run the script:
+   ```bash
    python analysis.py
+   ```
+
+## ✅ Output
+- Prints a short summary in the terminal:
+  - Total students
+  - Average study hours
+  - Average score
+  - Correlation between study hours and score
+  - Top performer
+- Opens a scatter plot window
+- Saves the figure as `student_performance_plot.png`
